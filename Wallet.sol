@@ -13,7 +13,7 @@ contract Wallet is Owner {
     struct Balance {
         uint balance;
         uint transactionCount;
-        mappin(address => Transaction) payments;
+        mapping (uint => Transaction) payments;
     }
 
     mapping(address => Balance) Wallets;
@@ -24,7 +24,7 @@ contract Wallet is Owner {
 
     receive() external payable { 
         Transaction memory t = Transaction(msg.value, block.timestamp);
-        Wallets[msg.sender].transactions[Wallets[msg.sender].transactionCount] = t;
+        Wallets[msg.sender].payments[Wallets[msg.sender].transactionCount] = t;
         Wallets[msg.sender].balance += msg.value;
         Wallets[msg.sender].transactionCount += 1;
     }

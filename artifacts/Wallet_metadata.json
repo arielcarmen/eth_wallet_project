@@ -109,11 +109,11 @@
 			]
 		},
 		"Wallet.sol": {
-			"keccak256": "0xe2266ce3f567d68cfc5ad0582d07cfc79dae8c1f6cd4fa5adfb507f27dac1d14",
+			"keccak256": "0x3a4b25604b07d5ecd8a95ddc836a44db7733f44197fd0f25f0c69050c7c2e3da",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://cd330489267f1bec083929776b9c31b66a5d50e13d0748de139e89914e92b660",
-				"dweb:/ipfs/QmUgJWBekPqiERW7ZheprF7td3uQ1731zzc7CvcstQWpo8"
+				"bzz-raw://fb75f73d5a08126d9a67171d901ccac30a78a9f6119fab5d603c8c403287609e",
+				"dweb:/ipfs/QmbJ1tKPef3a1J1Yh3ENchKyezUAusEKSTqcYj8k2SyF1T"
 			]
 		}
 	},
