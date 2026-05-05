@@ -1,0 +1,121 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "getTotalBalance",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_owner",
+						"type": "address"
+					}
+				],
+				"name": "myBalance",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address payable",
+						"name": "_to",
+						"type": "address"
+					},
+					{
+						"internalType": "uint256",
+						"name": "_amount",
+						"type": "uint256"
+					}
+				],
+				"name": "withdraw",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address payable",
+						"name": "_to",
+						"type": "address"
+					}
+				],
+				"name": "withdrawAll",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Wallet.sol": "Wallet"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Owner.sol": {
+			"keccak256": "0xf74ff8e6efd38d6c1a02aca9523c293a1e8aa6f81bef1fe270beefcb4e6b109f",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://bc7a02e49d9968dd9a11a4b83c8d6c718babc054ec39ec0182e13e531bf7070f",
+				"dweb:/ipfs/QmYXUABLmG7NRsdc3aXxtj4Nwx1Koy8pwBBqSanz5fcmPv"
+			]
+		},
+		"Wallet.sol": {
+			"keccak256": "0xe2266ce3f567d68cfc5ad0582d07cfc79dae8c1f6cd4fa5adfb507f27dac1d14",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://cd330489267f1bec083929776b9c31b66a5d50e13d0748de139e89914e92b660",
+				"dweb:/ipfs/QmUgJWBekPqiERW7ZheprF7td3uQ1731zzc7CvcstQWpo8"
+			]
+		}
+	},
+	"version": 1
+}
